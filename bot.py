@@ -14,9 +14,9 @@ from telegram.ext import (
 )
 
 # === CONFIG ===
-TOKEN = "8427426136:AAGNoawBZFgG7dwkj8g2zZYRxP_ICX02r5o"
-ADMIN_ID = 6857787949
-CHANNEL_ID = -1002689998835  # o'z kanal ID'ingni yozing
+TOKEN = "TOKEN"
+ADMIN_ID = ID
+CHANNEL_ID = -100123456789  # o'z kanal ID'ingni yozing
 
 CACHE_FILE = "video_cache.json"
 
