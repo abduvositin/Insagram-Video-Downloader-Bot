@@ -50,6 +50,3 @@ python bot.py
 - 📌 **Har bir videoning ostida ulashish tugmasi**
 
 ---
-
-## 📜 Litsenziya
-Ushbu loyiha shaxsiy foydalanish uchun mo‘ljallangan. Muallif ruxsatisiz tijorat maqsadida tarqatish taqiqlanadi.
